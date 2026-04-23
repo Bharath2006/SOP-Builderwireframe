@@ -1,0 +1,429 @@
+[1] style=Normal
+ELC MDM Knowledge Management Hub
+---
+[2] style=Normal
+Login Page for – Creator & End User
+---
+[3] style=Normal
+  [IMAGE] media/image1.jpeg
+---
+[4] style=ListParagraph
+Logo
+---
+[5] style=ListParagraph
+App Name
+---
+[6] style=ListParagraph
+Profile Picture
+---
+[7] style=ListParagraph
+Available Modules – DTP/SOP Hub, Video Hub, Process Hub, Exception Hub
+---
+[8] style=NormalWeb
+Clicking the three dots opens a popup displaying the logged-in user’s name, email ID, profile picture, and current role.Note: A user may have multiple roles, including an Admin role.
+---
+[10] style=Normal
+  [IMAGE] media/image2.jpeg
+---
+[11] style=Normal
+Clicking the People icon next to the current role opens a popup displaying all roles assigned to the logged-in user, allowing them to switch roles by selecting the desired one.
+  [IMAGE] media/image3.jpeg
+---
+[13] style=Normal
+DTP/SOP Hub
+---
+[15] style=Normal
+General Instructions –
+---
+[16] style=Normal
+Default sorting is based on the Modified Date.
+---
+[17] style=Normal
+Only documents created by the logged-in user will be available in the dashboard.
+---
+[18] style=Normal
+  [IMAGE] media/image4.png
+---
+[19] style=NormalWeb
+Back Button – Returns the user to the Home page.
+---
+[20] style=NormalWeb
+Add New Button – Opens a form to upload a new DTP along with its associated details.
+---
+[21] style=NormalWeb
+Search Box – Enables searching within the gallery by ID, SOP Title, Region, Market, Domain, or Status.
+---
+[22] style=NormalWeb
+Region, Market, and Domain Filters – Function using a cascading logic: selecting a Region will display only the corresponding Markets, and selecting a Market will display only the Domains related to that Region and Market. Multiple selections are supported, and a search option is available within each filter. Filters can also be selected individually, bypassing the cascading behavior if desired.
+---
+[23] style=NormalWeb
+Status Filter – Operates independently and is not part of the cascading mechanism.
+---
+[24] style=NormalWeb
+Sort Icon – Clicking this icon toggles the sort direction, updating the order of items displayed in the gallery.
+---
+[25] style=NormalWeb
+Clear Sort and Filter Buttons – Reset all filters and sorting, restoring the gallery to its default state.
+---
+[26] style=NormalWeb
+Link Icon – Provides quick access to the uploaded SOP via short links.
+---
+[27] style=NormalWeb
+Eye Icon – Redirects to a view-only page showing the filled details, uploaded document, and full document history (Draft, Submission, and Approval stages). A chat icon is also available for communication between the user, reviewer, and approver.
+---
+[28] style=NormalWeb
+Edit Icon – Enabled only when the document status is Draft, Sent Back, or Rejected.
+---
+[29] style=NormalWeb
+Delete Icon – Enabled only when the document status is Draft, Sent Back, or Rejected.
+---
+[31] style=NormalWeb
+OnClick of the Add new button…
+---
+[32] style=NormalWeb
+  [IMAGE] media/image5.png
+---
+[34] style=NormalWeb
+Mandatory Fields: All fields must be completed. At least one field must be filled to save the SOP as a draft.
+---
+[35] style=NormalWeb
+Clear Button: Resets all entries to their default state.
+---
+[36] style=NormalWeb
+Region Restrictions: Users can create SOPs only for their assigned regions.
+---
+[37] style=NormalWeb
+Example: A user in COE will see only COE-related options; other regions are not available.
+---
+[38] style=NormalWeb
+Cascading Logic:
+---
+[39] style=NormalWeb
+Market and Domain fields populate based on the selected Region and Market.
+---
+[40] style=NormalWeb
+Without selecting a Region, no options appear in Market or Domain.
+---
+[41] style=NormalWeb
+Downloading the Template: Click the Download icon to access the DTP template in view mode, then save it locally to make the necessary updates.
+---
+[42] style=NormalWeb
+Uploading the SOP: Use Upload SOP to upload the completed template, then click Save to store the SOP.
+---
+[43] style=NormalWeb
+  [IMAGE] media/image6.png
+---
+[44] style=NormalWeb
+  [IMAGE] media/image7.png
+---
+[45] style=NormalWeb
+Modifying an SOP: The Clear & Upload option allows replacing the uploaded SOP before saving or submitting.
+---
+[46] style=NormalWeb
+  [IMAGE] media/image8.png
+---
+[47] style=NormalWeb
+Saving or Submitting:
+---
+[48] style=NormalWeb
+Save as Draft to review further.
+---
+[49] style=NormalWeb
+  [IMAGE] media/image9.png
+---
+[50] style=NormalWeb
+Edit and Delete actions are enabled when the status is set to “Draft.”
+  [IMAGE] media/image10.png
+---
+[51] style=NormalWeb
+Submit for SOP Review to send the SOP to the designated reviewer.
+---
+[52] style=NormalWeb
+  [IMAGE] media/image11.png
+---
+[53] style=NormalWeb
+Submission Feedback:
+---
+[54] style=NormalWeb
+A green notification confirms successful submission.
+---
+[55] style=NormalWeb
+If required fields are missing, a red notification specifies the missing fields, highlights them in red, and blocks submission.
+---
+[56] style=NormalWeb
+  [IMAGE] media/image12.png
+---
+[57] style=NormalWeb
+If the Reviewer rejects the submission, the status will update to ‘Sent Back.’ The edit icon will then be enabled, allowing creator to make the necessary changes and resubmit the document.
+  [IMAGE] media/image13.png
+---
+[58] style=NormalWeb
+Click the eye icon to view the rejection comments and resubmit the document. The creator can also delete their submission when its status is Draft, Sent Back, or Rejected.
+  [IMAGE] media/image14.png
+---
+[59] style=NormalWeb
+After submission, the status will be displayed as ‘Resubmitted’.
+---
+[60] style=NormalWeb
+  [IMAGE] media/image15.png
+---
+[62] style=NormalWeb
+OnView Screen
+---
+[64] style=NormalWeb
+  [IMAGE] media/image16.png
+---
+[66] style=NormalWeb
+Document Link – Provides access to the uploaded document.
+---
+[67] style=NormalWeb
+Info Icon – Displays the complete SOP history, from the draft stage to the final approval, including details on who performed each action and when. This information is visible to the document creator, reviewer, and approver.
+---
+[68] style=NormalWeb
+  [IMAGE] media/image17.png
+---
+[69] style=NormalWeb
+Chat Icon – Enables communication between stakeholders: the creator can chat with the reviewer, the reviewer with the creator, and the approver with the creator.
+---
+[70] style=NormalWeb
+  [IMAGE] media/image18.png
+---
+[71] style=NormalWeb
+An Email will trigger to the respective Reviewers.
+---
+[72] style=NormalWeb
+  [IMAGE] media/image19.png
+---
+[74] style=NormalWeb
+Video – Add New
+---
+[75] style=NormalWeb
+  [IMAGE] media/image20.png
+---
+[77] style=NormalWeb
+Clicking Upload Video opens a SharePoint link. From there, select Upload → Files and upload the video.
+---
+[78] style=NormalWeb
+Once the upload is complete, the creator will receive the video link via Outlook. Copy and paste this link into the Video Link field.
+---
+[79] style=NormalWeb
+  [IMAGE] media/image21.png
+---
+[80] style=NormalWeb
+  [IMAGE] media/image22.png
+---
+[81] style=NormalWeb
+  [IMAGE] media/image23.png
+---
+[82] style=NormalWeb
+The adjacent arrow icon allows the link to be opened in a new tab for verification.
+---
+[83] style=NormalWeb
+This process does not follow an approval workflow; the video is published directly after submission.
+---
+[84] style=NormalWeb
+After publication, the creator is granted exclusive permission to edit or delete the video.
+  [IMAGE] media/image24.png
+---
+[85] style=NormalWeb
+Process Hub
+---
+[86] style=NormalWeb
+Process will be similar to the SOP Hub
+---
+[87] style=NormalWeb
+  [IMAGE] media/image25.png
+---
+[89] style=NormalWeb
+  [IMAGE] media/image26.png
+---
+[91] style=NormalWeb
+Exception Tracker
+---
+[92] style=NormalWeb
+The Creator can view only the exceptions logged for their assigned region. These exceptions do not go through an approval process and are published directly.
+---
+[93] style=NormalWeb
+  [IMAGE] media/image27.png
+---
+[94] style=NormalWeb
+The Region field is mandatory when saving a draft.
+---
+[95] style=NormalWeb
+  [IMAGE] media/image28.png
+---
+[96] style=NormalWeb
+If the “Need to be updated in DTP” toggle is enabled, the following three additional fields will appear.
+---
+[97] style=NormalWeb
+  [IMAGE] media/image29.png
+---
+[100] style=NormalWeb
+Reviewer Role-
+---
+[101] style=NormalWeb
+Select the role by clicking the People Icon and choosing Reviewer.
+  [IMAGE] media/image30.png
+---
+[102] style=NormalWeb
+Only DTP/SOP Hub  and Process Hub will be visible to them.
+---
+[103] style=NormalWeb
+  [IMAGE] media/image31.png
+---
+[104] style=NormalWeb
+Add new button will not be available.
+---
+[105] style=NormalWeb
+  [IMAGE] media/image32.png
+---
+[106] style=NormalWeb
+Clicking the eye icon will navigate you to the approval screen.
+---
+[108] style=NormalWeb
+  [IMAGE] media/image33.png
+---
+[110] style=NormalWeb
+When the Reject button is clicked, providing a comment is mandatory. The comment box will open to enter the remarks, after which the reviewer can proceed to click the Reject button to reject the SOP.
+---
+[111] style=NormalWeb
+  [IMAGE] media/image34.png
+---
+[112] style=NormalWeb
+  [IMAGE] media/image35.png
+---
+[113] style=NormalWeb
+When the Approve button is clicked, a pop-up will appear allowing the reviewer to select one or more approvers. The options displayed will be limited to the assigned approvers.
+---
+[114] style=NormalWeb
+  [IMAGE] media/image36.png
+---
+[117] style=NormalWeb
+Approver Role…
+---
+[118] style=NormalWeb
+Displays the itsm which got assigned to the Assigned Approver Quue.
+---
+[120] style=NormalWeb
+  [IMAGE] media/image37.png
+---
+[121] style=NormalWeb
+Rejection comment is mandatory here too.
+---
+[123] style=NormalWeb
+  [IMAGE] media/image38.png
+---
+[124] style=NormalWeb
+  [IMAGE] media/image39.png
+---
+[125] style=NormalWeb
+Once Approved, the SOP will be in Published Status.
+---
+[128] style=NormalWeb
+End User Role
+---
+[130] style=NormalWeb
+DTP/SOP Hub
+---
+[132] style=NormalWeb
+  [IMAGE] media/image40.png
+---
+[133] style=NormalWeb
+Add new and Status filed will not be visible.
+---
+[134] style=NormalWeb
+  [IMAGE] media/image41.png
+---
+[135] style=NormalWeb
+  [IMAGE] media/image42.png
+---
+[137] style=NormalWeb
+Video Hub
+---
+[138] style=NormalWeb
+  [IMAGE] media/image43.png
+---
+[139] style=NormalWeb
+  [IMAGE] media/image44.png
+---
+[141] style=NormalWeb
+Process Hub
+---
+[142] style=NormalWeb
+  [IMAGE] media/image45.png
+---
+[143] style=NormalWeb
+  [IMAGE] media/image46.png
+---
+[145] style=NormalWeb
+Exception Hub
+---
+[146] style=NormalWeb
+  [IMAGE] media/image47.png
+---
+[147] style=NormalWeb
+  [IMAGE] media/image48.png
+---
+[149] style=NormalWeb
+Admin
+---
+[150] style=NormalWeb
+If the loggedin user is Admin, then they can able to see the option to switch their role to Admin.
+---
+[151] style=NormalWeb
+  [IMAGE] media/image49.png
+---
+[153] style=NormalWeb
+OnClick will redirect to
+---
+[154] style=NormalWeb
+  [IMAGE] media/image50.png
+---
+[156] style=NormalWeb
+Add New – can help to add new user matrix.
+---
+[157] style=NormalWeb
+Add Admin – will allow to add new admins.
+---
+[158] style=NormalWeb
+On clicking Add Admin, a pop-up will open to add a new administrator. Enter the email ID of the person you want to assign as an admin and click Add to complete the action.
+  [IMAGE] media/image51.png
+---
+[160] style=NormalWeb
+Add New User Matrix –
+  [IMAGE] media/image52.png
+---
+[161] style=NormalWeb
+Either can choose already available choices or if you wan tto add new choices, click on add new -
+  [IMAGE] media/image53.png
+---
+[162] style=NormalWeb
+  [IMAGE] media/image54.png
+---
+[163] style=NormalWeb
+  [IMAGE] media/image55.png
+---
+[165] style=NormalWeb
+For adding new User Matrix – only Approvers is multi choice field.
+---
+[166] style=NormalWeb
+  [IMAGE] media/image56.png
+---
+[167] style=NormalWeb
+  [IMAGE] media/image57.png
+---
+[168] style=NormalWeb
+  [IMAGE] media/image58.png
+---
+[170] style=NormalWeb
+OnClick of delete –
+---
+[171] style=NormalWeb
+  [IMAGE] media/image59.png
+---
+[172] style=NormalWeb
+But that will not delete permanently – but will mark as InActive
+---
+[173] style=NormalWeb
+  [IMAGE] media/image60.png
+---
